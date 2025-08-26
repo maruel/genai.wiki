@@ -1,0 +1,1 @@
+The wiki exists to store images and videos for the examples.
